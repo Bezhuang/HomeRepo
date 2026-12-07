@@ -1,0 +1,33 @@
+# === 项目目录：实体在 ~/Coding，不在本仓库（以下为防御性忽略，防误放）===
+/微信工作台/
+/视频/
+/琴房/
+/本地工具/
+/Chrome插件/
+/qwen4-deploy/
+/个人财务/
+/音乐修音/
+
+# === 私人记忆：含个人信息，只在本地、不进 git ===
+/skills/memory/references/user.md
+/skills/memory/references/project.md
+/skills/memory/references/wechat-lessons.md
+/skills/memory/references/worklog.md
+
+# === 隐私与密钥 ===
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.mobileconfig
+credentials*
+secrets*
+
+# === 系统与缓存 ===
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+.workbuddy/
+node_modules/
