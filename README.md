@@ -94,6 +94,14 @@ cd ~/Coding/视频 && pnpm dlx hyperframes@0.8.230 render --output out.mp4
 
 ---
 
+## 外部技能（全局，不在本仓库）
+
+一套 31 个工程/生产力技能，全局装在 `~/.agents/skills/`，来自开源项目 `mattpocock/skills`。常用的是 `/grill-with-docs`（动手前把需求问穿）和 `/tdd`。
+
+- **首次在某个仓库用之前**，先跑一次 `/setup-matt-pocock-skills`（问 issue tracker、triage 标签、文档目录），否则拆票和评审类技能不知道往哪发。
+- 更新：`export all_proxy=http://127.0.0.1:7897 && npx skills@latest update -g`
+- 规则与主链路见 `AGENTS.md` 的「外部技能」一节。
+
 ## 环境（一句话）
 
 - **Python**：brew 3.13 全局，`python3 -m pip install 包`（清华源已配）。没有 venv。
